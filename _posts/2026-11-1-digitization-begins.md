@@ -1,12 +1,12 @@
 ---
 title: Volunteers begin digitizing content
-description: 
+description: The project takes off
 author: Time Walk
 date: 2026-11-01
 categories: [ project ]
 tags: [ project, Deal, Sandwich ]
 published: true
-featured: true
+featured: false
 media_subpath: /assets/img
 image: https://upload.wikimedia.org/wikipedia/commons/7/7a/Sandwich_%26_River_Stour.jpg
 permalink: /project/digitization-begins/

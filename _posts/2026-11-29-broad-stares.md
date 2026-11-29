@@ -37,8 +37,8 @@ In the 1989 _Thanet Times_ story about its theft, Mrs Smith said the original sk
 
 ### References
 
-[^ref1]: _Englishwoman’s Domestic Magazine_, 1871.
-[^ref2]: _Thanet Times_, March 1959.
-[^ref3]: _Thanet Times_, June 27, 1989.
+[^ref1]: 'Reminiscences of Charles Dickens.' _Englishwoman’s Domestic Magazine_, June 1, 1871, p. 357.
+[^ref2]: 'Breath of Dickens in Broadstairs.' _Thanet Times_, March 17, 1959.
+[^ref3]: 'Art thieves hit museum.' _Thanet Times_, June 27, 1989.
 [^ref4]: 'Who was the Lady? Mrs Christian's reminiscences of Charles Dickens', _The Dickensian_ May 1964.
-[^ref5]: _Thanet Times_, 1989
+[^ref5]: 'Art thieves hit museum.'_Thanet Times_, June 27, 1989

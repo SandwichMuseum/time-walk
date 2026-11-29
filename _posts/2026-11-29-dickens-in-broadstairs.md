@@ -1,7 +1,7 @@
 ---
-title: The only known image of Charles Dickens in Broadstairs 
+title: Broad-stares
 description: Here Ken reveals the remarkable story of a unique pen-and-ink sketch of Charles Dickens and friends on a night out in Broadstairs, the mysterious donor who left it at the town’s Dickens House museum and its subsequent theft and miraculous (sort of) restoration.
-author: Ken
+author: Ken Nickoll
 date: 2026-11-26
 categories: [ Broadstairs ]
 tags: [ Broadstairs, Dickens ]

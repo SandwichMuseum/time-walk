@@ -2,7 +2,7 @@
 title: "Gladys Waterer (1885 - 1971)"
 description: Gladys Waterer shaped early twentieth-century Dickens performance culture in Broadstairs through festival adaptations and leadership in the Dickens Fellowship. Her novels The Third Chance and The Lady in Mauve weave Margate, Ramsgate, and Broadstairs into coastal fiction that observes local amateur theatre politics and everyday seaside life."
 author: Professor Carolyn Oulton
-date: 2026-01-01
+date: 2026-04-05
 categories: [ Broadstairs ]
 tags: [ Broadstairs ]
 published: true

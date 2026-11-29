@@ -38,8 +38,8 @@ This article first appeared in Broadstairs Dickens Fellowship September 2019 new
 
 **References**
 
-[ref1]: Essay 'Coleridge and Wordsworth in the South-East of England', _The Coleridge Bulletin_, Winter 2006, page 42.   
-[ref2]: Essay 'Some Particulars of the Life of Samuel Rogers' by his nephew Samuel Sharpe appeared in _The Poetical Works of Samuel Rogers_, 1869.   
-[ref3]: Stories appeared in five newspapers in 1837: _The Examiner_, Sept 3, p. 7: _Morning Advertiser_, Sept 11, p. 3; _Morning Post_, Sept 11, p. 3; _Windsor & Eton Express_, Sept 16, p. 3; _Kentish Gazette_, Sept 19, p. 3.   
-[ref4]: Coleridge and Wordsworth in the South-East of England (see above).   
-[ref5]: Mackenzie, R Shelton. _The Life of Charles Dickens_, 1870, p. 243.
+[^ref1]: Essay 'Coleridge and Wordsworth in the South-East of England', _The Coleridge Bulletin_, Winter 2006, page 42.   
+[^ref2]: Essay 'Some Particulars of the Life of Samuel Rogers' by his nephew Samuel Sharpe appeared in _The Poetical Works of Samuel Rogers_, 1869.   
+[^ref3]: Stories appeared in five newspapers in 1837: _The Examiner_, Sept 3, p. 7: _Morning Advertiser_, Sept 11, p. 3; _Morning Post_, Sept 11, p. 3; _Windsor & Eton Express_, Sept 16, p. 3; _Kentish Gazette_, Sept 19, p. 3.   
+[^ref4]: Coleridge and Wordsworth in the South-East of England (see above).   
+[^ref5]: Mackenzie, R Shelton. _The Life of Charles Dickens_, 1870, p. 243.

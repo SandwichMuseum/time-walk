@@ -5,6 +5,7 @@ author: Ken Nickoll
 date: 2026-11-27
 categories: [ Broadstairs ]
 tags: [ Broadstairs, Dickens, Literary tourism ]
+permalink: /broadstairs/dickens-and-wordsworth
 published: true
 featured: false
 image: wc:William James Blacklock - Near Broadstairs - B1977.14.5790 - Yale Center for British Art.jpg

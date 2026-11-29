@@ -8,7 +8,7 @@ tags: [ Broadstairs, Dickens, Literary tourism ]
 permalink: /broadstairs/dickens-and-wordsworth
 published: true
 featured: false
-image: wc:Broadstairs, Kent.jpg
+image: wc:William James Blacklock - Near Broadstairs - B1977.14.5790 - Yale Center for British Art.jpg
 entreluma: true
 ---
 
@@ -16,7 +16,7 @@ It is early September 1837 and the small seaside resort of Broadstairs is playin
 <br><br>
 About 100 yards away at 5 Prospect Place[ref1] is the Romantic poet William Wordsworth. The 67-year-old is at the height of his fame and Queen Victoria will soon bestow upon him the post of Poet Laureate.
 
-{% include embed/image.html src="wc:Stanfield's Coast scenery - a series of picturesque views in the British channel and on the coast of France (1847) (14596480638).jpg" %}
+{% include embed/image.html src="wc:Broadstairs, Kent.jpg" %}
 
 This is Dickens’ first holiday to Broadstairs and he and his young family are staying in a modest flint-and-brick cottage in the narrowest part of the street. He spends his mornings writing the latest  instalment of his first novel _The Pickwick Papers_ and afternoons playing on the sands with his baby son Charlie or going for long walks. At least one friend comes down from London and they spend a merry evening in the bar at The Albion Hotel. Dickens had intended spending a month here but he leaves after only two weeks following a break-in at his London home.
 

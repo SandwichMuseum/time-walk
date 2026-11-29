@@ -8,12 +8,13 @@ tags: [ Broadstairs, Dickens ]
 published: false
 featured: false
 image: 
+permalink: /broadstairs/broad-stares/
 entreluma: true
 ---
 
 In the late summer of 1840 [Charles Dickens](https://www.kent-maps.online/dickens/dickens-broadstairs/) visited Broadstairs for six weeks whilst writing _The Old Curiosity Shop_. This was a ‘work hard, play hard’ holiday for the 28-year old author who had invited a large party of friends to join him at the seaside. He spent his mornings alone with ink, quill and paper but sought out his companions every afternoon for swimming from the bathing machines, hikes into the surrounding countryside and outings to nearby beauty spots. Evenings were spent dining out, going to the Margate theatre, attending balls or staying at home to play parlour games. 
 
-Edwin Hayes (1819-1904) - Broadstairs Harbour, Kent - VIS.1212 - Sheffield Galleries and Museums Trust.jpg
+{% include embed/image.html src="wc:Edwin Hayes (1819-1904) - Broadstairs Harbour, Kent - VIS.1212 - Sheffield Galleries and Museums Trust.jpg" %}
 
 Among those with whom Dickens socialised that summer was 19-year-old Eleanor Picken, a talented artist staying in Albion Street with his friend Charles Smithson. Eleanor kept a detailed diary of the many hours she spent in Dickens’ company and after his death she used her daily entries to write an account of the holiday. One incident she described almost certainly happened in the Ranelagh pleasure gardens in St Peter’s. 
 <br><br>
@@ -22,8 +23,6 @@ Whilst younger members of the Dickens’ party danced to the music of the milita
 Writing in the _Englishwoman’s Domestic Magazine_ in 1871, Eleanor said: ‘At last Dickens lost patience and turning, suddenly, confronted him, with “Pray, sir, are you a native of this place?” “N-no, sir,” stammered the individual. “Oh, I beg your pardon,” returned Dickens with elaborate politeness. “I fancied I could detect broad stares on your face.”  I need not say that the unhappy wight vanished into the shades of evening.’[^ref1] 
 <br><br>
 After marrying naval officer Edward Christian in 1842, Eleanor pursued a career in art and achieved the distinction of having ten of her portraits hung at the Royal Academy. 
-
-
 
 Fast forward to March 1959 – nearly 120 years after Dickens made his Broadstairs pun. [Miss Gladys Waterer]({{ site.baseurl }}/broadstairs/gladys-waterer-biography), secretary of the Broadstairs Dickens Fellowship and founder of the town’s Dickens Festival, was being interviewed by the _Thanet Times_ about how her home had become Dickens’ inspiration for Betsey Trotwood’s cottage in _David Copperfield_. The reporter wrote: ‘Miss Waterer told me she often receives gifts of old prints and relics of Dickens from strangers. She showed me one picture that had been pushed into her hands as she stood at her front door, with the explanation it came from a Mr Abbott. When Miss Waterer unwrapped it she found a drawing of a group of strollers, one evidently being Dickens and another with a wide grin on his face.’[^ref2] 
 <br><br>

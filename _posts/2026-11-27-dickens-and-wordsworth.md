@@ -11,9 +11,9 @@ image:
 entreluma: true
 ---
 
-It is early September 1837 and the small seaside resort of Broadstairs is playing host to two of Britain’s literary giants. At 12 High Street is Charles Dickens. Aged just 25, he is at the start  of his writing career. Within a few years he will be considered by many to be the greatest novelist of his age.  
+It is early September 1837 and the small seaside resort of Broadstairs is playing host to two of Britain’s literary giants. At 12 High Street is Charles Dickens. Aged just 25, he is at the start  of his writing career. Within a few years he will be considered by many to be the greatest novelist of his age. 
 <br><br>
-About 100 yards away at 5 Prospect Place[ref1] is the Romantic poet William Wordsworth. The 67-year-old is at the height of his fame and  Queen Victoria will soon bestow upon him the post of Poet Laureate. 
+About 100 yards away at 5 Prospect Place[ref1] is the Romantic poet William Wordsworth. The 67-year-old is at the height of his fame and  Queen Victoria will soon bestow upon him the post of Poet Laureate.
 
 This is Dickens’ first holiday to Broadstairs and he and his young family are staying in a modest flint-and-brick cottage in the narrowest part of the street. He spends his mornings writing the latest  instalment of his first novel _The Pickwick Papers_ and afternoons playing on the sands with his baby son Charlie or going for long walks. At least one friend comes down from London and they spend a merry evening in the bar at The Albion Hotel. Dickens had intended spending a month here but he leaves after only two weeks following a break-in at his London home. 
 

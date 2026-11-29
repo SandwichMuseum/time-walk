@@ -11,7 +11,7 @@ image:
 entreluma: true
 ---
 
-In the late summer of 1840 Charles Dickens visited Broadstairs for six weeks whilst writing _The Old Curiosity Shop-. This was a ‘work hard, play hard’ holiday for the 28-year old author who had invited a large party of friends to join him at the seaside. He spent his mornings alone with ink, quill and paper but sought out his companions every afternoon for swimming from the bathing machines, hikes into the surrounding countryside and outings to nearby beauty spots. Evenings were spent dining out, going to the Margate theatre, attending balls or staying at home to play parlour games. 
+In the late summer of 1840 Charles Dickens visited Broadstairs for six weeks whilst writing _The Old Curiosity Shop_. This was a ‘work hard, play hard’ holiday for the 28-year old author who had invited a large party of friends to join him at the seaside. He spent his mornings alone with ink, quill and paper but sought out his companions every afternoon for swimming from the bathing machines, hikes into the surrounding countryside and outings to nearby beauty spots. Evenings were spent dining out, going to the Margate theatre, attending balls or staying at home to play parlour games. 
 
 Among those with whom Dickens socialised that summer was 19-year-old Eleanor Picken, a talented artist staying in Albion Street with his friend Charles Smithson. Eleanor kept a detailed diary of the many hours she spent in Dickens’ company and after his death she used her daily entries to write an account of the holiday. One incident she described almost certainly happened in the Ranelagh pleasure gardens in St Peter’s. 
 <br><br>

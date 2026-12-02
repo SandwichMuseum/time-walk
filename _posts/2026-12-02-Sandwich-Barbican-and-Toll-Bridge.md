@@ -15,3 +15,8 @@ layout: post
 
 Sandwich is pretty. Snow is nice but cold. Doesn't it look pretty? It's a cold winters night. No one was around, nothing in sight. 
 {% include embed/image.html src="wc:Toll Bridge, Barbican building and Bell Hotel, Sandwich, Kent.jpg" %}
+
+
+
+l love snow and Sandwich
+{% include embed/image.html src="wc:Barbican and Toll bridge bankside of River Stour, Sandwich, Kent.jpg" %}

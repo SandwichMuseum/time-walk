@@ -18,5 +18,9 @@ Sandwich is pretty. Snow is nice but cold. Doesn't it look pretty? It's a cold w
 
 
 
+{% include embed/youtube.html vid="ihD7x-3ttMc" caption="sandwich" %}
+
+
+
 l love snow and Sandwich
 {% include embed/image.html src="wc:Barbican and Toll bridge bankside of River Stour, Sandwich, Kent.jpg" %}

@@ -10,3 +10,8 @@ featured: false
 image: wc:The Barbican and Toll Bridge in winter, Sandwich, Kent.jpg
 layout: post
 ---
+
+
+
+Sandwich is pretty. Snow is nice but cold. Doesn't it look pretty? It's a cold winters night. No one was around, nothing in sight. 
+{% include embed/image.html src="wc:Toll Bridge, Barbican building and Bell Hotel, Sandwich, Kent.jpg" %}
